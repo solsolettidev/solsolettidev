@@ -5,12 +5,12 @@
 </p>
 
 <p align="center">
-  I take ideas from a hunch to production: AI-first, and with the evidence on the table.
+  I work on backend, data and AI agents at Teramot. I also make small tools and a game.
 </p>
 
-I'm an Information Systems Engineer (UTN) based in Rosario, Argentina, working as an Engineer at **[Teramot](https://teramot.com)**. I build data systems, backend services and applications on top of language models and AI agents, from the query engine and the protocol to the interface people actually use.
+I'm an Information Systems Engineer (UTN) based in Rosario, Argentina, working as an Engineer at **[Teramot](https://teramot.com)**. I work on data systems, backend services and applications with language models and AI agents.
 
-I work AI-first: I explore early, prototype fast, measure honestly and keep only what holds up. Outside work, [Valentín Torassa Colombero](https://github.com/ValentinTorassa) and I build developer tools and games together under the name **[Legios](https://legios.com.ar)**.
+I like trying things early, measuring them and keeping what works. Outside work, [Valentín Torassa Colombero](https://github.com/ValentinTorassa) and I build developer tools and games together under the name **[Legios](https://legios.com.ar)**.
 
 I write about what I build, break and fix at **[solsoletti.com/blog](https://solsoletti.com/blog/)**.
 
@@ -20,11 +20,11 @@ I write about what I build, break and fix at **[solsoletti.com/blog](https://sol
 
 *Dec. 2025 – present*
 
-**[Teramot Beacon](https://docs.teramot.com/blog/eight-rows-not-twelve-million/)**: I'm the main author of the node, the UI and much of the protocol. Beacon answers business questions in plain language by pulling only the slice of data each question needs into DuckDB, inside the customer's own network: one process, one container, any cloud or on-prem.
+**[Teramot Custom](https://docs.teramot.com/blog/eight-rows-not-twelve-million/)** (formerly Beacon): I work on the node, the UI and the protocol. It answers business questions in plain language by pulling only the slice of data each question needs into DuckDB, inside the customer's own network: one process, one container, any cloud or on-prem.
 
 - **Slice cache** validated by source version, not by TTL.
 - **TLP protocol**: a versioned, cloud-agnostic contract for dashboards, monitors, artifacts, refresh and scheduling.
-- **MCP server**: Beacon as tools for agents, plus the node's own assistant loop.
+- **MCP server**: Custom as tools for agents, plus the node's own assistant loop.
 - **Dashboards and alerts**: cross-filtering, small multiples, monitors and stale-data alerts.
 - **Data quality**: catches join fan-out, duplicates, mismatched keys and mixed currencies.
 - **Next.js UI**: every answer with a narrative, a table, an auto-chart, the SQL and cache provenance.
@@ -33,25 +33,28 @@ I write about what I build, break and fix at **[solsoletti.com/blog](https://sol
 
 **Current focus:** MCP servers, read-only agent surfaces, caching over business data, and LLM applications that show where every answer comes from.
 
-Previously, I was an IT Intern at Argental, where I led **[Busquetti](https://busquetti.argental.com.ar/)**, a multi-agent AI product advisor (one agent per machine line), and migrated it from OpenAI agents to a RAG pipeline I built myself.
+Previously, I was an IT Intern at Argental, where I worked on **[Busquetti](https://busquetti.argental.com.ar/)**, an AI product advisor with one agent per machine line, and moved it from OpenAI agents to our own RAG pipeline.
 
 ## Legios
 
 Developer tools and games I build with Valentín. Tools that look at what's already on disk before calling a model. *"Wrong memory is worse than no memory."*
 
-- **cartographer** *(private, I lead it)*: charts a repo before anyone sails it. A deterministic symbolic context artifact plus a symbol index on tree-sitter and SQLite. Zero model tokens.
-- **pipeline** *(private, built by both of us)*: from an approved spec to a verified PR, with per-run isolation on ECS Fargate.
-- **[quartermaster](https://github.com/legiosai/quartermaster)** *(public, Valen leads it)*: how much quota you have left, in every agent account on the machine. Installs with brew, npm, apt, scoop and winget. No network, no credentials.
+- **cartographer** *(private)*: charts a repo before anyone sails it. A deterministic symbolic context artifact plus a symbol index on tree-sitter and SQLite. Zero model tokens.
+- **pipeline** *(private)*: from an approved spec to a verified PR, with per-run isolation on ECS Fargate.
+- **[quartermaster](https://github.com/legiosai/quartermaster)** *(public, mostly Valen's)*: how much quota you have left, in every agent account on the machine. Installs with brew, npm, apt, scoop and winget.
+- **[tidbit](https://tidbit.legios.com.ar)** *(public)*: the tech dictionary, explained simply. 616 terms in English and Spanish, with a JSON API and an MCP server.
+- **[bolsillo](https://bolsillo.legios.com.ar)** *(public)*: what your whole shopping list costs at every supermarket in Rosario.
 - **[Sun and Moon](https://sunandmoon.legios.com.ar)**: a two-player cooperative puzzle platformer about the only hour two lovers can share. Playable in the browser.
 
 ## Projects & open source
 
+- **[Vueltito](https://vueltito.legios.com.ar)**: a point-of-sale and inventory system I made for my parents' store.
 - **[nats-trail](https://github.com/solsolettidev/nats-trail)**: agent-native observability for NATS and JetStream. A web UI, a CLI and an MCP server over one bounded query engine. Follow a `request_id` across four streams without opening four terminals, and let an agent look at production without being able to touch it. Published on [npm](https://www.npmjs.com/package/nats-trail), Apache-2.0. *[How it got there →](https://solsoletti.com/blog/a-flag-is-not-a-guarantee/)*
 - **[aeternum](https://github.com/solsolettidev/aeternum)**: a curated personal photo archive: gallery, collections, favorites and friends. React, Supabase and Playwright. **[Open the app →](https://www.aeternumarchive.com/)**
 
 ## Writing
 
-- **[Eight Rows, Not Twelve Million](https://docs.teramot.com/blog/eight-rows-not-twelve-million/)** · Teramot Engineering: the cache behind Teramot Beacon. Pull only the slice a question needs, and invalidate by source version instead of a TTL.
+- **[Eight Rows, Not Twelve Million](https://docs.teramot.com/blog/eight-rows-not-twelve-million/)** · Teramot Engineering: the cache behind Teramot Custom (then called Beacon). Pull only the slice a question needs, and invalidate by source version instead of a TTL.
 - **[A Flag Is Not a Guarantee](https://solsoletti.com/blog/a-flag-is-not-a-guarantee/)**: how nats-trail went from yet another NATS GUI to a place where an agent can look at production without being able to touch it.
 
 ## Technical toolkit
