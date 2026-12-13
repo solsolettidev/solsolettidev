@@ -20,7 +20,7 @@ I write about what I build, break and fix at **[solsoletti.com/blog](https://sol
 
 *Dec. 2025 – present*
 
-**[Teramot Custom](https://docs.teramot.com/blog/eight-rows-not-twelve-million/)**: I work on the node, the UI and the protocol. It answers business questions in plain language by pulling only the slice of data each question needs into DuckDB, inside the customer's own network: one process, one container, any cloud or on-prem.
+**[Teramot Custom](https://docs.teramot.com/blog/eight-rows-not-twelve-million/)**: an AI data analytics platform that runs inside the customer's network: it queries live sources and brings together verifiable answers, dashboards, alerts, and row- and column-level permissions. I work on the node, the UI and the protocol.
 
 - **Slice cache** validated by source version, not by TTL.
 - **TLP protocol**: a versioned, cloud-agnostic contract for dashboards, monitors, artifacts, refresh and scheduling.
