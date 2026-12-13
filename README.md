@@ -20,7 +20,7 @@ I write about what I build, break and fix at **[solsoletti.com/blog](https://sol
 
 *Dec. 2025 – present*
 
-**[Teramot Custom](https://docs.teramot.com/blog/eight-rows-not-twelve-million/)** (formerly Beacon): I work on the node, the UI and the protocol. It answers business questions in plain language by pulling only the slice of data each question needs into DuckDB, inside the customer's own network: one process, one container, any cloud or on-prem.
+**[Teramot Custom](https://docs.teramot.com/blog/eight-rows-not-twelve-million/)**: I work on the node, the UI and the protocol. It answers business questions in plain language by pulling only the slice of data each question needs into DuckDB, inside the customer's own network: one process, one container, any cloud or on-prem.
 
 - **Slice cache** validated by source version, not by TTL.
 - **TLP protocol**: a versioned, cloud-agnostic contract for dashboards, monitors, artifacts, refresh and scheduling.
@@ -54,7 +54,7 @@ Developer tools and games I build with Valentín. Tools that look at what's alre
 
 ## Writing
 
-- **[Eight Rows, Not Twelve Million](https://docs.teramot.com/blog/eight-rows-not-twelve-million/)** · Teramot Engineering: the cache behind Teramot Custom (then called Beacon). Pull only the slice a question needs, and invalidate by source version instead of a TTL.
+- **[Eight Rows, Not Twelve Million](https://docs.teramot.com/blog/eight-rows-not-twelve-million/)** · Teramot Engineering: the cache behind Teramot Custom. Pull only the slice a question needs, and invalidate by source version instead of a TTL.
 - **[A Flag Is Not a Guarantee](https://solsoletti.com/blog/a-flag-is-not-a-guarantee/)**: how nats-trail went from yet another NATS GUI to a place where an agent can look at production without being able to touch it.
 
 ## Technical toolkit
